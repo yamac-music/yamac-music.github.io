@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yamac-music.github.io/ninchi-test-site/sitemap.xml
